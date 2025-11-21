@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="260dp"
+    android:background="#4CAF50"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <!-- ส่วนภาพโลโก้ใน CardView -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        app:cardCornerRadius="60dp"
+        app:cardElevation="8dp"
+        android:layout_marginBottom="10dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/psclogo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Logo" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- ข้อความชื่อสาขา -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="สาขาเทคโนโลยีสารสนเทศ"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <!-- ข้อความเพิ่มเติม (เช่นชื่อมหาวิทยาลัย) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="วิทยาลัยเทคนิคเพชรบุรี"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:layout_marginTop="3dp" />
+
+</LinearLayout>
